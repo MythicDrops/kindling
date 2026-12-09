@@ -20,6 +20,6 @@ jobs:
         uses: JetBrains/qodana-action@e42ff2d2727091337983f607598abbbce4e25f1f # v2023.3.1
         with:
           linter: jetbrains/qodana-jvm
-      - uses: github/codeql-action/upload-sarif@b7bf0a3ed3ecfa44160715d7c442788f65f0f923 # v3
+      - uses: github/codeql-action/upload-sarif@bd1677e6543e453c6fa94c1e3b3227af5a7d69d6 # v3
         with:
           sarif_file: ${{ runner.temp }}/qodana/results/qodana.sarif.json
